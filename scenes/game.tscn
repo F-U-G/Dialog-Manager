@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://bp5janmvcywcw"]
+
+[ext_resource type="PackedScene" uid="uid://daek3x2ascln2" path="res://scenes/npc.tscn" id="1_uwrxv"]
+[ext_resource type="PackedScene" uid="uid://e6jg421ae76n" path="res://scenes/player.tscn" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://coghj70rdins5" path="res://scenes/dialog_manager.tscn" id="3_lnu2h"]
+
+[node name="Game" type="Node"]
+
+[node name="NPCs" type="Node" parent="."]
+
+[node name="NPC1" parent="NPCs" instance=ExtResource("1_uwrxv")]
+position = Vector2(216, 150)
+
+[node name="NPC2" parent="NPCs" instance=ExtResource("1_uwrxv")]
+position = Vector2(523, 152)
+
+[node name="NPC3" parent="NPCs" instance=ExtResource("1_uwrxv")]
+position = Vector2(819, 157)
+
+[node name="Player" parent="." instance=ExtResource("2_yqjtg")]
+position = Vector2(524, 475)
+
+[node name="Dialog Manager" parent="." instance=ExtResource("3_lnu2h")]

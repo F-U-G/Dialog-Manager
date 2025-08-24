@@ -1,0 +1,14 @@
+{
+	"npc1": {
+		"name": "Bob",
+		"text": "Hello world!"
+	},
+	"npc2": {
+		"name": "Fug",
+		"text": "You are very gay, lol."
+	},
+	"npc3": {
+		"name": "John",
+		"text": "What's up gamer?"
+	}
+}
