@@ -15,6 +15,10 @@ run/main_scene="uid://bp5janmvcywcw"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://assets/icon.svg"
 
+[autoload]
+
+Global="*res://scripts/global.gd"
+
 [input]
 
 left={

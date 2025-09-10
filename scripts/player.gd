@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 @export var speed = 400
+#@onready var interact_zone = $Area2D
 
 func get_input():
 	var input_direction = Input.get_vector("left", "right", "up", "down")
