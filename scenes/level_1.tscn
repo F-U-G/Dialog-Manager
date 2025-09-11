@@ -3,12 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://daek3x2ascln2" path="res://scenes/npc.tscn" id="1_014kd"]
 [ext_resource type="Script" uid="uid://m10drv4g3ocy" path="res://scripts/level_1.gd" id="1_rus8k"]
 
-[node name="Level1" type="Node2D" node_paths=PackedStringArray("npc1", "npc2", "npc3")]
+[node name="Level1" type="Node2D"]
 script = ExtResource("1_rus8k")
 json = "res://level_1.json"
-npc1 = NodePath("NPCs/NPC1")
-npc2 = NodePath("NPCs/NPC2")
-npc3 = NodePath("NPCs/NPC3")
 
 [node name="NPCs" type="Node" parent="."]
 

@@ -24,15 +24,15 @@ func load_json(level_json: String) -> void:
 		print("can not parse dialog.json")
 		return
 
-func start_dialog(npc_id: int) -> String:
-	var npc = data.npc_name
-	# this function is very messed up and is a work in progress
+# this function will access data in the data var using params to find the right data.
+func start_dialog(npc_name: String) -> void: 
+	var npc = data.get(npc_name)
 
 	print(npc.name)
 	print(npc.text)
 
+	# Send to UI here
 
-
-	return "" # this function will access data in the data var using params to find the right data.
+	return 
 
 

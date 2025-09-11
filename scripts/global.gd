@@ -1,3 +1,3 @@
 extends Node
 
-signal send_dialog(npc_id: int)
+signal send_dialog(npc_name: String)

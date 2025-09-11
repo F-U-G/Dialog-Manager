@@ -1,9 +1,9 @@
 extends Node
 
 @export var level1 : PackedScene
-#@export var level2 : PackedScene
-@export var dialog_manager : Node
-# var current_level
+# add more levels if you want
+#@export var level2 : PackedScene 
+@onready var dialog_manager := $"Dialog Manager"
 
 func _ready() -> void:
 	# instanctiate scene for level one	
