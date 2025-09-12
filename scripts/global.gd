@@ -1,3 +1,6 @@
 extends Node
 
-signal send_dialog(npc_name: String)
+signal player_interact(npc_name: String)
+
+signal display_dialog(npc_name: String, text: String)
+

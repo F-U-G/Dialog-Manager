@@ -1,11 +1,11 @@
 {
 	"NPC1": {
 		"name": "Bob",
-		"text": "Hello world!"
+		"text": "This is a lot of text to test how the UI looks with multiple lines of dialog. Placeholder text is really cool and good. This might look bad if it extends past the container but that is on purpose. Test text test text test text test text."
 	},
 	"NPC2": {
 		"name": "Fug",
-		"text": "You are very gay, lol."
+		"text": "You're bad at this game, lol."
 	},
 	"NPC3": {
 		"name": "John",

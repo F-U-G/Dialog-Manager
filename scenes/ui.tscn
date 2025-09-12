@@ -1,24 +1,46 @@
-[gd_scene format=3 uid="uid://bqil5iu0oc6t3"]
+[gd_scene load_steps=2 format=3 uid="uid://bqil5iu0oc6t3"]
 
-[node name="UI" type="Control"]
+[ext_resource type="Script" uid="uid://vl30haqdcs24" path="res://scripts/ui.gd" id="1_nt7q6"]
+
+[node name="UI" type="Control" node_paths=PackedStringArray("name_label", "text_label")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_nt7q6")
+name_label = NodePath("PanelContainer/Dialog Container/Name")
+text_label = NodePath("PanelContainer/Dialog Container/Text")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="PanelContainer" type="PanelContainer" parent="."]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -259.0
-offset_top = -180.0
-offset_right = 259.0
+offset_left = -202.125
+offset_top = -127.0
+offset_right = 202.125
 offset_bottom = -50.0
 grow_horizontal = 2
 grow_vertical = 0
-color = Color(0.38722965, 0.7238718, 0.89811873, 1)
+
+[node name="Dialog Container" type="HBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="PanelContainer/Dialog Container"]
+custom_minimum_size = Vector2(75, 120)
+layout_mode = 2
+text = "Name :
+
+
+"
+horizontal_alignment = 1
+
+[node name="Text" type="Label" parent="PanelContainer/Dialog Container"]
+custom_minimum_size = Vector2(315, 120)
+layout_mode = 2
+text = "This is a placeholder."
+autowrap_mode = 2

@@ -17,4 +17,3 @@ position = Vector2(524, 475)
 script = ExtResource("4_lbhrr")
 
 [node name="UI" parent="." instance=ExtResource("5_iywne")]
-visible = false
